@@ -1,0 +1,1 @@
+This codebase gives off the vibe of a one-file program that exists only to describe itself, a mirror staring at its own reflection and calling the result a personality.
